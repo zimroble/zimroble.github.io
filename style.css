@@ -64,8 +64,12 @@ p { margin: 0; }
 .tile {
   flex: none; width: 38px; height: 38px; display: grid; place-items: center;
   background: var(--tile); border: 1px solid var(--line); border-radius: 8px;
-  font-size: 11px; font-weight: 500; letter-spacing: .02em; color: var(--text);
+  overflow: hidden;
 }
+.tile img { width: 26px; height: 26px; object-fit: contain; display: block; }
+.tile-light { background: #ffffff; }               /* logos with white or black artwork */
+.tile-fill img { width: 100%; height: 100%; object-fit: cover; }
+.tile-text { font-size: 13px; font-weight: 500; color: var(--text); letter-spacing: -.02em; }
 .job-main { flex: 1; min-width: 0; }
 .role { font-size: 1.05rem; font-weight: 400; }
 .org { color: var(--muted); font-size: .95rem; }
@@ -86,7 +90,7 @@ p { margin: 0; }
 footer { margin-top: 56px; color: var(--muted); font-size: .85rem; }
 
 /* Controls (top right, quiet) */
-.controls { position: fixed; top: 18px; right: 20px; display: flex; gap: 4px; z-index: 5; }
+.controls { position: absolute; top: 18px; right: 20px; display: flex; gap: 4px; z-index: 5; }
 .ctl {
   width: 34px; height: 34px; display: grid; place-items: center;
   background: none; border: none; border-radius: 8px; color: var(--muted); cursor: pointer;
@@ -117,8 +121,9 @@ footer { margin-top: 56px; color: var(--muted); font-size: .85rem; }
 
 @media (max-width: 600px) {
   main { padding: 64px 22px 80px; }
-  .job { align-items: flex-start; flex-wrap: wrap; }
-  .job .when { order: -1; width: 100%; text-align: left; padding-left: 52px; margin-bottom: -10px; }
+  .job { display: grid; grid-template-columns: 38px 1fr; column-gap: 14px; align-items: start; }
+  .job .tile { grid-row: span 2; margin-top: 2px; }
+  .job .when { grid-column: 2; text-align: left; margin-top: 4px; }
   .item { flex-direction: column; gap: 2px; }
-  .item .when { order: -1; padding-top: 0; }
+  .item .when { padding-top: 0; }
 }
