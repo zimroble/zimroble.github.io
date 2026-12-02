@@ -1,5 +1,5 @@
 const root = document.documentElement;
-const DEFAULT_ACCENT = '#2563eb';
+const DEFAULT_ACCENT = '#3b82f6';
 
 /* ---------- Light / dark theme ---------- */
 document.getElementById('theme-toggle').addEventListener('click', () => {
@@ -8,10 +8,6 @@ document.getElementById('theme-toggle').addEventListener('click', () => {
   localStorage.setItem('theme', next);
 });
 
-// Follow system changes unless the visitor picked a theme
-window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => {
-  if (!localStorage.getItem('theme')) root.dataset.theme = e.matches ? 'dark' : 'light';
-});
 
 /* ---------- Color picker ---------- */
 const toggle = document.getElementById('color-toggle');
