@@ -6,6 +6,8 @@ document.getElementById('theme-toggle').addEventListener('click', () => {
   const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
   root.dataset.theme = next;
   localStorage.setItem('theme', next);
+  // Match Safari's toolbar / status bar to the page
+  document.querySelector('meta[name="theme-color"]').content = next === 'dark' ? '#0e0e0e' : '#fafafa';
 });
 
 
