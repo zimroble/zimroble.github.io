@@ -1,5 +1,5 @@
 const root = document.documentElement;
-const DEFAULT_ACCENT = '#3b82f6';
+const DEFAULT_ACCENT = '#2563eb';
 
 /* ---------- Light / dark theme ---------- */
 document.getElementById('theme-toggle').addEventListener('click', () => {
