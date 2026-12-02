@@ -41,8 +41,8 @@ header { display: flex; align-items: center; gap: 18px; }
   width: 72px; height: 72px; border-radius: 50%;
   border: 1px solid var(--line);
 }
-/* zoomed-in crop of the photo, centred on Nazim */
-.avatar img { position: absolute; width: 180px; max-width: none; left: -10px; top: -58px; }
+/* zoomed-in crop of the photo, centred on Nazim (lake photo) */
+.avatar img { position: absolute; width: 120px; max-width: none; left: -20px; top: -82px; }
 h1 { font-size: 1.05rem; font-weight: 500; margin: 0 0 6px; }
 .tagline { color: var(--muted); margin: 0; }
 
