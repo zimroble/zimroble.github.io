@@ -16,9 +16,18 @@
       if (accent) document.documentElement.style.setProperty('--accent', accent);
     })();
   </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <!-- Background: gradient, glass orbs and soft color blobs -->
+  <div class="bg" aria-hidden="true">
+    <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+    <span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span><span class="orb o4"></span>
+  </div>
+
   <header class="nav">
     <div class="container nav-inner">
       <a href="#top" class="logo">Nazim Roble</a>
@@ -63,7 +72,7 @@
   <main id="top">
     <!-- Hero -->
     <section class="hero container">
-      <div class="hero-text">
+      <div class="hero-text glass">
       <p class="eyebrow">Computer Engineering @ York University</p>
       <h1>Hi, I'm <span class="grad-text">Nazim.</span></h1>
       <p class="lead">
@@ -90,7 +99,8 @@
     </section>
 
     <!-- About -->
-    <section id="about" class="section container about">
+    <section id="about" class="section container">
+      <div class="glass about">
       <img class="about-photo" src="assets/img/me-lake.webp" alt="Nazim sitting on a dock by a lake at sunset" width="433" height="768" loading="lazy">
       <div>
         <h2>About</h2>
@@ -104,12 +114,14 @@
           workshops and industry panels for NSBE at York. Helping other people get into tech matters a lot to me.
         </p>
       </div>
+      </div>
     </section>
 
     <!-- Experience -->
     <section id="experience" class="section container">
       <h2>Experience</h2>
 
+      <div class="glass">
       <div class="timeline">
         <article class="job">
           <div class="job-head">
@@ -154,6 +166,7 @@
             <li>Ran 6+ workshops and industry panels drawing <strong>60+ students</strong> each, and grew turnout <strong>25%</strong> year over year by co-hosting with sponsors and clubs.</li>
           </ul>
         </article>
+      </div>
       </div>
     </section>
 
@@ -249,7 +262,7 @@ branches:    static not-taken</code></pre>
         <div><h3>Tools &amp; Databases</h3><p>Git, GitHub Actions, Docker, Linux, PostgreSQL, Redis, CMake</p></div>
         <div><h3>Testing</h3><p>Jest, Vitest, Playwright, pytest, GoogleTest</p></div>
       </div>
-      <p class="edu">
+      <p class="edu glass">
         <strong>B.Eng. Computer Engineering</strong>, York University, Lassonde School of Engineering · Expected May 2028
         <br><strong>Cisco Certified Network Associate (CCNA)</strong>
       </p>
@@ -257,7 +270,7 @@ branches:    static not-taken</code></pre>
 
     <!-- Contact -->
     <section id="contact" class="section container contact">
-      <div class="contact-card">
+      <div class="contact-card glass">
       <h2>Get in touch</h2>
       <p>Open to new grad and internship roles, and always happy to talk about projects.</p>
       <a href="mailto:nazimroble1@gmail.com" class="btn btn-primary">nazimroble1@gmail.com</a>
